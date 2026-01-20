@@ -1,0 +1,143 @@
+.portfolio-main__map {
+    height: 100%;
+    width: 100%;
+    border-radius: 0 20px 20px 0;
+}
+.contacts-main {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    border: 1px solid #B3B3B3;
+    border-radius: 20px;
+    height: 577px;
+    margin: 0 0 70px 0;
+}
+.map-list__item {
+    display: flex;
+    gap: 20px;
+    cursor: pointer;
+}
+.map-list__info {
+    display: flex;
+    flex-direction: column;
+}
+.block__contacts {
+    display: flex;
+    gap: 10px;
+}
+.portfolio-main__close {
+    display: none;
+}
+
+.contacts-main__sidebar {
+    width: 463px;
+    -ms-flex-negative: 0;
+    flex-shrink: 0;
+    padding: 15px 24px 15px 21px;
+}
+
+.portfolio-main__inner {
+    padding: 0 5px 0 0;
+    height: 100%;
+    overflow: auto;
+    scrollbar-color: #D8D8D8 #F5F3F3;
+}
+
+.portfolio-main__inner::-webkit-scrollbar {
+    width: 7px;
+}
+
+.portfolio-main__inner::-webkit-scrollbar-thumb {
+    background: #D8D8D8;
+    border-radius: 100px;
+}
+
+.portfolio-main__inner::-webkit-scrollbar-track {
+    background: #F5F3F3;
+    border-radius: 100px;
+}
+
+.portfolio-main__map {
+    height: 100%;
+    width: 100%;
+    border-radius: 0 20px 20px 0;
+}
+
+#map>ymaps {
+    border-radius: 0 20px 20px 0;
+    overflow: hidden;
+}
+
+#map .ymaps-2-1-79-balloon__content {
+    font: 16px/24px "Gilroy";
+    padding: 10px 12px 3px 12px;
+}
+
+.portfolio-main-item {
+    padding: 28px 0 28px 0;
+    border-bottom: 1px solid #B3B3B3;
+}
+
+.portfolio-main-item:first-child {
+    padding-top: 13px;
+}
+
+.portfolio-main-item:last-child {
+    border: none;
+    padding-bottom: 13px;
+}
+
+.portfolio-main-item__head {
+    font-size: 20px;
+    font-weight: 700;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    gap: 10px;
+    line-height: 26px;
+    margin: 0 0 15px 0;
+    cursor: pointer;
+}
+
+.portfolio-main-item__head svg {
+    -ms-flex-negative: 0;
+    flex-shrink: 0;
+}
+
+.portfolio-main-item__row {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    gap: 10px 19px;
+    padding: 0 0 0 32px;
+}
+
+.portfolio-main-item__row .product-card__category {
+    margin: 0;
+}
+
+.ymaps-2-1-79-balloon__content h3 {
+    margin: 0 0 6px 0;
+}
+
+.ymaps-2-1-79-balloon__content p {
+    margin: 0 0 12px 0;
+}
+
+.ymaps-2-1-79-balloon {
+    margin: 0 0 0 15px;
+}
+
+.ymaps-2-1-79-balloon__content a {
+    display: inline-block;
+    background: #2C2C86;
+    padding: 5px 20px;
+    text-align: center;
+    border-radius: 100px;
+    color: #fff;
+}
