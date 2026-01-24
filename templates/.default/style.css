@@ -141,3 +141,12 @@
     border-radius: 100px;
     color: #fff;
 }
+.map-list__img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.map-list__img img {
+    max-height: 100px;
+}

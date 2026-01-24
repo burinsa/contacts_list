@@ -224,7 +224,7 @@ class vacanciesComponent extends CBitrixComponent
             $arResult['ITEMS'][$row['ID']]['SORT'] = $row['SORT'];
             $arResult['ITEMS'][$row['ID']]['NAME'] = $row['NAME'];
             $arResult['ITEMS'][$row['ID']]['PREVIEW_TEXT'] = $row['PREVIEW_TEXT'];
-            $arResult['ITEMS'][$row['ID']]['PICTURE'] = CFile::ResizeImageGet($row['PREVIEW_PICTURE'], array('width'=>200, 'height'=>200), BX_RESIZE_IMAGE_PROPORTIONAL, true);
+            $arResult['ITEMS'][$row['ID']]['PICTURE'] = CFile::ResizeImageGet($row['PREVIEW_PICTURE'], array(), BX_RESIZE_IMAGE_PROPORTIONAL, true);
             if (in_array($row['PROPERTY_CODE'], $this->getProperty())) {
                 $arResult['ITEMS'][$row['ID']]['PROPERTIES'][$row['PROPERTY_CODE']]['CODE'] = $row['PROPERTY_CODE'];
                 $arResult['ITEMS'][$row['ID']]['PROPERTIES'][$row['PROPERTY_CODE']]['NAME'] = $row['PROPERTY_NAME'];

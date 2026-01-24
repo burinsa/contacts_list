@@ -160,6 +160,7 @@ $arComponentParameters = array(
             "TYPE" => "STRING",
             "DEFAULT" => "",
         ],
+        "FIELD_CODE" => CIBlockParameters::GetFieldCode(Loc::getMessage("IBLOCK_FIELD"), "DATA_SOURCE"),
         "PROPERTY_CODE" => [
             "PARENT" => "DATA_SOURCE",
             "NAME" => Loc::getMessage("T_IBLOCK_PROPERTY"),

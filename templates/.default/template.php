@@ -9,7 +9,6 @@ Loc::loadMessages(__FILE__);
  * @var array $arParams
  *
  */
-
 ?>
 <div class="contacts-main">
 <div class="contacts-main__sidebar jsSidebar">
@@ -51,6 +50,11 @@ Loc::loadMessages(__FILE__);
                         <?php endforeach;?>
                     <?php endif;?>
                 </div>
+                <?php if(in_array('PREVIEW_PICTURE', $arParams["FIELD_CODE"]) && !empty($item["PICTURE"])):?>
+                    <div class="map-list__img">
+                        <img src="<?=$item["PICTURE"]['src']?>" alt="<?= $item["NAME"]?>">
+                    </div>
+                <?php endif;?>
             </div>
         <?endforeach;?>
     </div>
