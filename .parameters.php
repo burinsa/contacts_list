@@ -4,6 +4,8 @@ if (!defined("B_PROLOG_INCLUDED") || B_PROLOG_INCLUDED!==true) die();
 /** @var array $arCurrentValues */
 
 use Bitrix\Main\Loader;
+use Bitrix\Main\Localization\Loc;
+Loc::loadMessages(__FILE__);
 
 if (!Loader::includeModule('iblock'))
 {
@@ -56,15 +58,15 @@ if(!empty($iblocks)) {
 }
 // сортировка
 $arSorts = [
-    "ASC"=>GetMessage("T_IBLOCK_DESC_ASC"),
-    "DESC"=>GetMessage("T_IBLOCK_DESC_DESC"),
+    "ASC"=>Loc::getMessage("T_IBLOCK_DESC_ASC"),
+    "DESC"=>Loc::getMessage("T_IBLOCK_DESC_DESC"),
 ];
 $arSortFields = [
-    "ID" => GetMessage("T_IBLOCK_DESC_FID"),
-    "NAME" => GetMessage("T_IBLOCK_DESC_FNAME"),
-    "ACTIVE_FROM" => GetMessage("T_IBLOCK_DESC_FACT"),
-    "SORT" => GetMessage("T_IBLOCK_DESC_FSORT"),
-    "TIMESTAMP_X" => GetMessage("T_IBLOCK_DESC_FTSAMP"),
+    "ID" => Loc::getMessage("T_IBLOCK_DESC_FID"),
+    "NAME" => Loc::getMessage("T_IBLOCK_DESC_FNAME"),
+    "ACTIVE_FROM" => Loc::getMessage("T_IBLOCK_DESC_FACT"),
+    "SORT" => Loc::getMessage("T_IBLOCK_DESC_FSORT"),
+    "TIMESTAMP_X" => Loc::getMessage("T_IBLOCK_DESC_FTSAMP"),
 ];
 
 $arProperty_LNS = [];
@@ -105,21 +107,21 @@ $arComponentParameters = array(
     "PARAMETERS" => array(
         "IBLOCK_TYPE" => array(
             "PARENT" => "BASE",
-            "NAME" => GetMessage("IBLOCK_TYPE"),
+            "NAME" => Loc::getMessage("IBLOCK_TYPE"),
             "TYPE" => "LIST",
             "VALUES" => $arBlock,
             "REFRESH" => "Y",
         ),
         "IBLOCK_ID" => array(
             "PARENT" => "BASE",
-            "NAME" => GetMessage("IBLOCK_IBLOCK"),
+            "NAME" => Loc::getMessage("IBLOCK_IBLOCK"),
             "TYPE" => "LIST",
             "VALUES" => $arIBlocks,
             "REFRESH" => "Y",
         ),
         "SORT_BY1" => [
             "PARENT" => "DATA_SOURCE",
-            "NAME" => GetMessage("T_IBLOCK_DESC_IBORD1"),
+            "NAME" => Loc::getMessage("T_IBLOCK_DESC_IBORD1"),
             "TYPE" => "LIST",
             "DEFAULT" => "ACTIVE_FROM",
             "VALUES" => $arSortFields,
@@ -127,7 +129,7 @@ $arComponentParameters = array(
         ],
         "SORT_ORDER1" => [
             "PARENT" => "DATA_SOURCE",
-            "NAME" => GetMessage("T_IBLOCK_DESC_IBBY1"),
+            "NAME" => Loc::getMessage("T_IBLOCK_DESC_IBBY1"),
             "TYPE" => "LIST",
             "DEFAULT" => "DESC",
             "VALUES" => $arSorts,
@@ -135,7 +137,7 @@ $arComponentParameters = array(
         ],
         "SORT_BY2" => [
             "PARENT" => "DATA_SOURCE",
-            "NAME" => GetMessage("T_IBLOCK_DESC_IBORD2"),
+            "NAME" => Loc::getMessage("T_IBLOCK_DESC_IBORD2"),
             "TYPE" => "LIST",
             "DEFAULT" => "SORT",
             "VALUES" => $arSortFields,
@@ -143,7 +145,7 @@ $arComponentParameters = array(
         ],
         "SORT_ORDER2" => [
             "PARENT" => "DATA_SOURCE",
-            "NAME" => GetMessage("T_IBLOCK_DESC_IBBY2"),
+            "NAME" => Loc::getMessage("T_IBLOCK_DESC_IBBY2"),
             "TYPE" => "LIST",
             "DEFAULT" => "ASC",
             "VALUES" => $arSorts,
@@ -154,13 +156,13 @@ $arComponentParameters = array(
         ],
         "FILTER_NAME" => [
             "PARENT" => "DATA_SOURCE",
-            "NAME" => GetMessage("T_IBLOCK_FILTER"),
+            "NAME" => Loc::getMessage("T_IBLOCK_FILTER"),
             "TYPE" => "STRING",
             "DEFAULT" => "",
         ],
         "PROPERTY_CODE" => [
             "PARENT" => "DATA_SOURCE",
-            "NAME" => GetMessage("T_IBLOCK_PROPERTY"),
+            "NAME" => Loc::getMessage("T_IBLOCK_PROPERTY"),
             "TYPE" => "LIST",
             "MULTIPLE" => "Y",
             "VALUES" => $arProperty_LNS,
@@ -168,7 +170,7 @@ $arComponentParameters = array(
         ],
         "PROPERTY_CODE_ADDRESS" => [
             "PARENT" => "DATA_SOURCE",
-            "NAME" => GetMessage("T_IBLOCK_PROPERTY_ADDRESS"),
+            "NAME" => Loc::getMessage("T_IBLOCK_PROPERTY_ADDRESS"),
             "TYPE" => "LIST",
             "MULTIPLE" => "N",
             "VALUES" => $arPropertyAddress,
@@ -176,7 +178,7 @@ $arComponentParameters = array(
         ],
         "PROPERTY_CODE_COORDINATES" => [
             "PARENT" => "DATA_SOURCE",
-            "NAME" => GetMessage("T_IBLOCK_PROPERTY_COORDINATES"),
+            "NAME" => Loc::getMessage("T_IBLOCK_PROPERTY_COORDINATES"),
             "TYPE" => "LIST",
             "MULTIPLE" => "N",
             "VALUES" => $arPropertyCoordinates,
@@ -184,7 +186,7 @@ $arComponentParameters = array(
         ],
         "PROPERTY_CODE_PHONE" => [
             "PARENT" => "DATA_SOURCE",
-            "NAME" => GetMessage("T_IBLOCK_PROPERTY_PHONE"),
+            "NAME" => Loc::getMessage("T_IBLOCK_PROPERTY_PHONE"),
             "TYPE" => "LIST",
             "MULTIPLE" => "N",
             "VALUES" => $arPropertyPhone,
@@ -192,7 +194,7 @@ $arComponentParameters = array(
         ],
         "PROPERTY_CODE_EMAIL" => [
             "PARENT" => "DATA_SOURCE",
-            "NAME" => GetMessage("T_IBLOCK_PROPERTY_EMAIL"),
+            "NAME" => Loc::getMessage("T_IBLOCK_PROPERTY_EMAIL"),
             "TYPE" => "LIST",
             "MULTIPLE" => "N",
             "VALUES" => $arPropertyEmail,
@@ -200,21 +202,21 @@ $arComponentParameters = array(
         ],
         "PROPERTY_CODE_SHEDULLE" => [
             "PARENT" => "DATA_SOURCE",
-            "NAME" => GetMessage("T_IBLOCK_PROPERTY_SHEDULLE"),
+            "NAME" => Loc::getMessage("T_IBLOCK_PROPERTY_SHEDULLE"),
             "TYPE" => "LIST",
             "MULTIPLE" => "N",
             "VALUES" => $arPropertyEmail,
             "ADDITIONAL_VALUES" => "Y",
         ],
         'API_KEY' => [
-            'NAME' => GetMessage('MYMS_PARAM_API_KEY'),
+            'NAME' => Loc::getMessage('MYMS_PARAM_API_KEY'),
             'TYPE' => 'STRING',
             'DEFAULT' => '',
             'PARENT' => 'ADDITIONAL_SETTINGS',
         ],
         "ICON_BALOON" => [
             "PARENT" => "BASE_SETTINGS",
-            "NAME" => GetMessage('ICON_BALOON_MAP'),
+            "NAME" => Loc::getMessage('ICON_BALOON_MAP'),
             "TYPE" => "FILE",
             "FD_TARGET" => "F",
             "FD_UPLOAD" => true,
@@ -223,7 +225,7 @@ $arComponentParameters = array(
         ],
         "ICON_POINT" => [
             "PARENT" => "BASE_SETTINGS",
-            "NAME" => GetMessage('ICON_POINT'),
+            "NAME" => Loc::getMessage('ICON_POINT'),
             "TYPE" => "FILE",
             "FD_TARGET" => "F",
             "FD_UPLOAD" => true,
@@ -232,7 +234,7 @@ $arComponentParameters = array(
         ],
         "SHOW_INFO_TO_MAP" => [
             "PARENT" => "ADDITIONAL_SETTINGS",
-            "NAME" => GetMessage("T_IBLOCK_DESC_SHOW_INFO_TO_MAP"),
+            "NAME" => Loc::getMessage("T_IBLOCK_DESC_SHOW_INFO_TO_MAP"),
             "TYPE" => "CHECKBOX",
             "DEFAULT" => "N",
         ]

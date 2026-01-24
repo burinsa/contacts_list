@@ -10,9 +10,6 @@ Loc::loadMessages(__FILE__);
  *
  */
 
-//echo "<pre>";
-//var_dump($arResult["ITEMS"]);
-//echo "</pre>";
 ?>
 <div class="contacts-main">
 <div class="contacts-main__sidebar jsSidebar">
